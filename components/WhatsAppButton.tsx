@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 export default function WhatsAppButton() {
   // Replace with your actual WhatsApp business number (country code + number, no '+' or spaces)
-  const phoneNumber = "91+ 7017389787";
+  const phoneNumber = "917017389787";
   const message =
     "Hello Maheshwar Industries, I would like to inquire about your services / request a quote.";
 
