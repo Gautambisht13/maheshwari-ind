@@ -39,7 +39,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="font-medium">Call Us</h3>
-                  <p className="text-zinc-400 font-light mt-1">+91 </p>
+                  <p className="text-zinc-400 font-light mt-1">+91 7017389787</p>
                 </div>
               </div>
 
@@ -78,7 +78,7 @@ export default function ContactPage() {
                   type="email" 
                   id="email" 
                   className="w-full bg-zinc-950 border border-zinc-800 rounded-lg px-4 py-3 text-zinc-100 focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-all"
-                  placeholder="john@example.com"
+                  placeholder="fireenderuk@example.com"
                   required
                 />
               </div>
