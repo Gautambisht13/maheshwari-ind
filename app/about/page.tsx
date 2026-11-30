@@ -29,7 +29,7 @@ const boardMembers = [
 const siteEngineers = [
   {
     name: "Er.Tej Singh Negi [Lead Engineer]",
-    role: "Head Site Engineer — Fire & Hydrant Systems",
+    role: "Projest Engineer",
     specialty: "Fire Line Installation, Sprinkler Networks & Fire Alarm Integration",
     experience: "12+ Years On-Site Experience",
   },
