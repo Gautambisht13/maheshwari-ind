@@ -25,10 +25,10 @@ const portfolioItems = [
   },
   {
     id: 4,
-    type: "image",
+    type: "video",
     title: "Smart Factory Dashboard",
     category: "Software",
-    src: "/img5.jpg",
+    src: "/vid.mp4",
   },
 ];
 
