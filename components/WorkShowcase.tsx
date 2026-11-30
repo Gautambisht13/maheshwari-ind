@@ -28,7 +28,7 @@ const portfolioItems = [
     type: "image",
     title: "Smart Factory Dashboard",
     category: "Software",
-    src: "/img3.jpg",
+    src: "/img5.jpg",
   },
 ];
 
