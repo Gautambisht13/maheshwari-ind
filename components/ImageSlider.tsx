@@ -17,7 +17,7 @@ const slides = [
   },
   {
     id: 2,
-    src: "/img1.jpg",
+    src: "/vid7.mp4",
     badge: "Thermal & Utility Piping",
     title: "Non-IBR Boiler Lines, Chillers & Cooling Towers",
     subtitle:
@@ -25,7 +25,7 @@ const slides = [
   },
   {
     id: 3,
-    src: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=1600&auto=format&fit=crop",
+    src: "/vid6.mp4",
     badge: "Heavy Structural Fabrication",
     title: "Industrial Chimneys & Structural Tin Sheds",
     subtitle:
@@ -51,6 +51,9 @@ export default function ImageSlider() {
     setCurrentIndex((prev) => (prev === slides.length - 1 ? 0 : prev + 1));
   };
 
+  const currentSlide = slides[currentIndex];
+  const isVideo = currentSlide.src.toLowerCase().endsWith(".mp4");
+
   return (
     <section className="relative w-full h-[78vh] md:h-[88vh] pt-20 overflow-hidden bg-zinc-950">
       <AnimatePresence mode="wait">
@@ -62,14 +65,27 @@ export default function ImageSlider() {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="absolute inset-0"
         >
-          <Image
-            src={slides[currentIndex].src}
-            alt={slides[currentIndex].title}
-            fill
-            priority
-            className="object-cover"
-            sizes="100vw"
-          />
+          {isVideo ? (
+            <video
+              key={currentSlide.src}
+              src={currentSlide.src}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              className="absolute inset-0 w-full h-full object-cover"
+            />
+          ) : (
+            <Image
+              src={currentSlide.src}
+              alt={currentSlide.title}
+              fill
+              priority
+              className="object-cover"
+              sizes="100vw"
+            />
+          )}
 
           {/* Dark Gradient Overlays for Crisp White Text Readability */}
           <div className="absolute inset-0 bg-gradient-to-r from-zinc-950/95 via-zinc-950/75 to-zinc-950/40" />
@@ -86,7 +102,7 @@ export default function ImageSlider() {
                 className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-600/20 border border-red-500/40 text-red-400 text-xs font-semibold tracking-wider uppercase mb-6 backdrop-blur-md"
               >
                 <Flame className="w-3.5 h-3.5 text-red-500" />
-                <span>{slides[currentIndex].badge}</span>
+                <span>{currentSlide.badge}</span>
               </motion.div>
 
               <motion.h1
@@ -95,7 +111,7 @@ export default function ImageSlider() {
                 transition={{ delay: 0.25, duration: 0.5 }}
                 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white leading-[1.1] mb-6 drop-shadow-sm"
               >
-                {slides[currentIndex].title}
+                {currentSlide.title}
               </motion.h1>
 
               <motion.p
@@ -104,7 +120,7 @@ export default function ImageSlider() {
                 transition={{ delay: 0.35, duration: 0.5 }}
                 className="text-base md:text-xl text-zinc-300 font-light leading-relaxed max-w-2xl mb-10"
               >
-                {slides[currentIndex].subtitle}
+                {currentSlide.subtitle}
               </motion.p>
 
               {/* Red Primary Button + White Glass Secondary Button */}

@@ -4,31 +4,31 @@ import ScrollReveal from "./ScrollReveal";
 const portfolioItems = [
   {
     id: 1,
-    type: "image",
-    title: "Precision Manufacturing",
+    type: "video",
+    title: "Industrial Chimney Installation",
     category: "Industrial",
-    src: "/img1.jpg",
+    src: "/vid6.mp4",
   },
   {
     id: 2,
     type: "video",
-    title: "Automated Assembly Line",
-    category: "Infrastructure",
-    src: "/vid1.mp4",
+    title: "Chiller plant commissioning",
+    category: "Industrial",
+    src: "/vid7.mp4",
   },
   {
     id: 3,
     type: "image",
-    title: "Server Deployment",
-    category: "Digital Solutions",
+    title: "Fire Hydrant System Setup",
+    category: "Industrial and Commercial",
     src: "/img2.jpg",
   },
   {
     id: 4,
     type: "video",
-    title: "Smart Factory Dashboard",
-    category: "Software",
-    src: "/vid.mp4",
+    title: "Cooling tower Installation",
+    category: "Industrial",
+    src: "/vid8.mp4",
   },
 ];
 
