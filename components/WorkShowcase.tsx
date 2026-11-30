@@ -30,6 +30,13 @@ const portfolioItems = [
     category: "Industrial",
     src: "/vid8.mp4",
   },
+  {
+    id: 5,
+    type: "video",
+    title: "Cooling tower Installation",
+    category: "Industrial",
+    src: "/vid9.mp4",
+  },
 ];
 
 export default function WorkShowcase() {
