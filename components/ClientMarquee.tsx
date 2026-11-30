@@ -16,6 +16,13 @@ const clients = [
   { name: "Balmer Lawrie", logo: "/clients/img9.jpg" },
   { name: "Coral Laboratories Limited", logo: "/clients/img8.jpg" },
   { name: "Hype", logo: "/clients/img10.png" },
+  { name: "PNPL", logo: "/clients/img11.webp" },
+  { name: "EAST AFRICAN", logo: "/clients/img17.jpeg" },
+  { name: "beehive ayurveda medical college", logo: "/clients/img18.jpeg" },
+  { name: "sushila institute of medical sciences", logo: "/clients/img19.jpeg" },
+  { name: "Trunut", logo: "/clients/img20.jpeg" },
+  { name: "KERON", logo: "/clients/img21.jpeg" },
+  { name: "CU-V-KAR", logo: "/clients/img22.jpeg" },
 ];
 
 export default function ClientMarquee() {
