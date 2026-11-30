@@ -13,6 +13,9 @@ const clients = [
   { name: "Rydburg Pharmaceuticals Ltd", logo: "/clients/img14.jpg" },
   { name: "EPACK Durable Ltd", logo: "/clients/img15.png" },
   { name: "Numero Uno Clothing Ltd", logo: "/clients/img16.jpg" },
+  { name: "Balmer Lawrie", logo: "/clients/img9.jpg" },
+  { name: "Coral Laboratories Limited", logo: "/clients/img8.jpg" },
+  { name: "Hype", logo: "/clients/img10.png" },
 ];
 
 export default function ClientMarquee() {
